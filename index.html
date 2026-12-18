@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+    <canvas id="graph" style="margin-bottom: 25px;"></canvas>
+
+    <hr>
+
+    <select name="Functions" id="funcDDM">
+        <option value="linear">Linear</option>
+        <option value="parabola">Parabola</option>
+        <option value="sqRoot">Square root</option>
+        <option value="cubic">Cubic</option>
+    </select>
+
+    <p style="margin: 0px;" id="resText">Resolution : 50</p>
+    <input type="range" name="Resolution" id="res" value="50" min = "10" max="100">
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="./_04_12.js"></script>
+</body>
+</html>
